@@ -1,0 +1,144 @@
+[
+  {
+    "id": "notif_1776098889432_65fd1ee5",
+    "type": "weekly_insight",
+    "title": "Weekly crop health report",
+    "body": "Your weekly summary is now available. Soil moisture levels are optimal.",
+    "createdAt": "2026-04-13T16:48:09.433Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776098889433_05b3411b",
+    "type": "soil_map",
+    "title": "Soil Map Updated",
+    "body": "Nitrogen levels detected as slightly low in the East sector. View recommended fertilizers.",
+    "createdAt": "2026-04-13T16:48:09.433Z",
+    "read": true
+  },
+  {
+    "id": "notif_1776098932582_c713a566",
+    "type": "scan_result",
+    "title": "Your scan result is ready",
+    "body": "Leaf Rust • Confidence 68%",
+    "relatedId": "scan_1776098932581_4bf1c657",
+    "createdAt": "2026-04-13T16:48:52.582Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776098945577_670ea0b5",
+    "type": "expert_request",
+    "title": "Expert request submitted",
+    "body": "We’ll notify you when an expert replies.",
+    "relatedId": "exp_1776098945576_8b833d77",
+    "createdAt": "2026-04-13T16:49:05.577Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776098964605_459d4b08",
+    "type": "expert_reply",
+    "title": "Expert replied to your request",
+    "body": "Tap to view your treatment plan.",
+    "relatedId": "exp_1776098945576_8b833d77",
+    "createdAt": "2026-04-13T16:49:24.605Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776101927590_ff4fa26f",
+    "type": "scan_result",
+    "title": "Your scan result is ready",
+    "body": "Early Blight • Confidence 82%",
+    "relatedId": "scan_1776101927578_193e6751",
+    "createdAt": "2026-04-13T17:38:47.590Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776102007206_856850c4",
+    "type": "expert_request",
+    "title": "Expert request submitted",
+    "body": "We’ll notify you when an expert replies.",
+    "relatedId": "exp_1776102007200_9e268c28",
+    "createdAt": "2026-04-13T17:40:07.206Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776102021273_45ade153",
+    "type": "expert_reply",
+    "title": "Expert replied to your request",
+    "body": "Tap to view your treatment plan.",
+    "relatedId": "exp_1776102007200_9e268c28",
+    "createdAt": "2026-04-13T17:40:21.273Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776105926818_a69bd640",
+    "type": "scan_result",
+    "title": "Your scan result is ready",
+    "body": "Early Blight • Confidence 82%",
+    "relatedId": "scan_1776105926815_1b532ee3",
+    "createdAt": "2026-04-13T18:45:26.818Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776105940473_973000c3",
+    "type": "expert_request",
+    "title": "Expert request submitted",
+    "body": "We’ll notify you when an expert replies.",
+    "relatedId": "exp_1776105940471_22170ff4",
+    "createdAt": "2026-04-13T18:45:40.473Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776105956090_c3177c90",
+    "type": "expert_reply",
+    "title": "Expert replied to your request",
+    "body": "Tap to view your treatment plan.",
+    "relatedId": "exp_1776105940471_22170ff4",
+    "createdAt": "2026-04-13T18:45:56.090Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776162861839_13bfbd70",
+    "type": "scan_result",
+    "title": "Your scan result is ready",
+    "body": "Brown Spot • Confidence 64%",
+    "relatedId": "scan_1776162861834_86eb7b35",
+    "createdAt": "2026-04-14T10:34:21.839Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776163721398_0eb94622",
+    "type": "scan_result",
+    "title": "Your scan result is ready",
+    "body": "Brown Spot • Confidence 64%",
+    "relatedId": "scan_1776163721391_84f762a7",
+    "createdAt": "2026-04-14T10:48:41.398Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776163873929_09190279",
+    "type": "scan_result",
+    "title": "Your scan result is ready",
+    "body": "Bacterial Blight • Confidence 68%",
+    "relatedId": "scan_1776163873889_8dbf68ea",
+    "createdAt": "2026-04-14T10:51:13.929Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776164898697_6511ce55",
+    "type": "scan_result",
+    "title": "Your scan result is ready",
+    "body": "Sheath Blight • Confidence 67%",
+    "relatedId": "scan_1776164898662_ce008b2a",
+    "createdAt": "2026-04-14T11:08:18.697Z",
+    "read": false
+  },
+  {
+    "id": "notif_1776165039693_2213b705",
+    "type": "scan_result",
+    "title": "Your scan result is ready",
+    "body": "Sheath Blight • Confidence 67%",
+    "relatedId": "scan_1776165039626_24135ebe",
+    "createdAt": "2026-04-14T11:10:39.693Z",
+    "read": false
+  }
+]

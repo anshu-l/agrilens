@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>AgriLens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="device">
+      <main id="app" class="app" aria-live="polite"></main>
+
+      <nav id="bottomNav" class="bottom-nav is-hidden" aria-label="Bottom navigation">
+        <button class="bn-item" data-route="home" aria-label="Home">
+          <span class="bn-ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5"/><path d="M7 10v9h10v-9"/></svg>
+          </span>
+          <span class="bn-t">HOME</span>
+        </button>
+        <button class="bn-item" data-route="history" aria-label="History">
+          <span class="bn-ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <span class="bn-t">HISTORY</span>
+        </button>
+        <button class="bn-item bn-fab" data-route="capture" aria-label="Scan">
+          <span class="bn-fab-inner" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 8V5h3"/><path d="M20 8V5h-3"/><path d="M4 16v3h3"/><path d="M20 16v3h-3"/><rect x="7" y="7" width="10" height="10" rx="2"/></svg>
+          </span>
+        </button>
+        <button class="bn-item" data-route="library" aria-label="Library">
+          <span class="bn-ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="5" width="5" height="14" rx="1"/><rect x="10" y="5" width="5" height="14" rx="1"/><rect x="16" y="5" width="4" height="14" rx="1"/></svg>
+          </span>
+          <span class="bn-t">LIBRARY</span>
+        </button>
+        <button class="bn-item" data-route="profile" aria-label="Profile">
+          <span class="bn-ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 19a7 7 0 0 1 14 0"/></svg>
+          </span>
+          <span class="bn-t">PROFILE</span>
+        </button>
+      </nav>
+    </div>
+
+    <input
+      id="fileInput"
+      class="sr-only"
+      type="file"
+      accept="image/*"
+      capture="environment"
+    />
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
