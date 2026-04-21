@@ -113,7 +113,7 @@ export function renderHome({ elApp, showBottomNav, setActiveNav, setHash, render
           .map(
             (entry) => `
             <button class="crop-chip ${entry.crop === state.activeCrop ? "is-active" : ""}" data-crop="${entry.crop}">
-              <span class="crop-chip__icon">${icon("leaf")}</span>
+              <span class="crop-chip__img"><img src="${entry.cropImage}" alt="${escapeHtml(entry.crop)}" class="crop-chip__img"></span>
               <span class="crop-chip__label">${escapeHtml(entry.crop)}</span>
             </button>
           `

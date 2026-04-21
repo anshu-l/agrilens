@@ -17,7 +17,7 @@ export function confidenceBadge(confidence) {
 export function brandMark() {
   return `
     <div class="brand-mark">
-      <span class="brand-mark__icon">${icon("leaf")}</span>
+      <span class="brand-mark__icon"><img src="assets/logo.jpeg" alt="AgriLens Logo"></span>
       <span class="brand-mark__text">AgriLens</span>
     </div>
   `;

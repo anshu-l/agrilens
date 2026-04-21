@@ -88,7 +88,9 @@ export function renderLogin({ elApp, showBottomNav, setHash }) {
   elApp.innerHTML = `
     <section class="screen screen--soft login-screen">
       <div class="screen-shell">
-        <div class="login-mark">${icon("leaf")}</div>
+        <div class="login-mark">
+          <img src="/assets/logo.jpeg" alt="AgriLens Logo" class="logo-image">
+        </div>
         <div class="brand-title">AgriLens</div>
         <div class="headline-xl headline-xl--center">Welcome back</div>
         <p class="lead-text lead-text--center">Access your dashboard to manage your harvest.</p>

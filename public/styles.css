@@ -129,7 +129,12 @@ img {
   gap: 12px;
   margin-bottom: 18px;
 }
-
+.crop-chip__img {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 50%;
+}
 .topbar__title {
   min-width: 0;
 }
